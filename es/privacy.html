@@ -10,7 +10,7 @@
 <main>
 <nav><a href="../ko/privacy.html">한국어</a><a href="../ja/privacy.html">日本語</a><a href="../en/privacy.html">English</a><a href="../es/privacy.html">Español</a> · <a href="terms.html">Términos del servicio</a></nav>
 <h1>Política de privacidad</h1>
-<p class="meta">Ace Road · Operado por: bohemorae-studio · Fecha de entrada en vigor: 21 de diciembre de 2026</p>
+<p class="meta">Ace Road · Operado por: bohemorae-studio · Fecha de entrada en vigor: 26 de diciembre de 2026</p>
 
 <p>bohemorae-studio (en adelante, el "Operador") trata la información personal de los usuarios como se describe a continuación al operar el juego móvil Ace Road (en adelante, el "Juego"). Solo recopilamos la información mínima que el Juego necesita y no la vendemos.</p>
 
@@ -23,9 +23,11 @@
 <tr><td>Compras</td><td>Número de transacción, ID del producto, tienda (App Store o Google Play), datos de la transacción verificados por la tienda (hora de compra, entorno de pago, etc.) e historial de entregas. No recibimos datos del medio de pago, como números de tarjeta</td><td>Los recibimos de su dispositivo y de la tienda al realizar una compra</td></tr>
 <tr><td>Recompensas por anuncios</td><td>Número de transacción del anuncio, bloque de anuncios, detalle de la recompensa, token de recompensa de un solo uso y fecha de visualización</td><td>Google AdMob los envía al servidor cuando usted ve un anuncio con recompensa</td></tr>
 <tr><td>Registros de acceso</td><td>Dirección IP y hora de la solicitud al conectarse al servidor</td><td>Quedan registrados automáticamente en los registros de acceso del proveedor del servidor (Supabase)</td></tr>
+<tr><td>Diagnóstico de errores</td><td>Número de compilación de la aplicación, plataforma (nombre del sistema operativo), ajuste de idioma de la aplicación, tipo de error (fallo de red, error del servidor o respuesta con formato incorrecto), nombre de la función en la que se produjo el error, código de estado HTTP y mensaje de error (hasta 300 caracteres, tras eliminar todo lo que parezca una dirección de correo electrónico, un ID de cuenta o un token) y la hora en que el servidor guardó el registro</td><td>La aplicación los envía automáticamente cuando falla una solicitud al servidor mientras usted tiene la sesión iniciada (fallo de red, error del servidor de la serie 500 o respuesta con formato incorrecto). Como máximo 5 informes cada vez que se ejecuta la aplicación. La hora de guardado la añade el servidor</td></tr>
 </table>
 <p>Si participa en el desafío semanal, su apodo, código público, país, puntuación y posición se muestran a otros usuarios en la clasificación. La clasificación muestra a los 100 primeros de la semana a usuarios de todos los países. Se reinicia cada lunes a las 00:00 (hora de Corea) y las semanas anteriores dejan de mostrarse. Puede cambiar su apodo una vez al día. Si no quiere seguir apareciendo, escríbanos (apartado 10) o elimine su cuenta. No use su nombre real ni sus datos de contacto como apodo. Si no participa, no se publica nada.</p>
 <p>La siguiente información se guarda solo en su dispositivo y no se envía a los servidores del Operador: su año de nacimiento (para verificar la edad), el token para mantener la sesión iniciada (guardado cifrado), si ya vio las pantallas de aviso, los códigos públicos de los usuarios que haya bloqueado y las imágenes de momentos destacados que usted guarde. Las notificaciones del juego se programan dentro del dispositivo y no recibimos ningún token de notificaciones push.</p>
+<p>Los diagnósticos de errores no contienen su ID de cuenta, su apodo ni el contenido de la solicitud, y el servidor los guarda sin ningún valor que indique de qué cuenta proceden. No obstante, se envían mientras usted tiene la sesión iniciada: la solicitud lleva su token de inicio de sesión, que el servidor comprueba, y su dirección IP y la hora de la solicitud quedan en los registros de acceso del proveedor del servidor (véase la tabla anterior), como las de cualquier otra solicitud. Como los registros guardados no están vinculados a ninguna cuenta, no podemos localizar, facilitar ni eliminar los diagnósticos de errores de un usuario concreto. Además, la aplicación envía su número de compilación con cada solicitud al servidor. El servidor usa este número solo para comprobar si la versión ya no es compatible y pedirle que actualice, y no lo guarda para esa comprobación.</p>
 
 <h2>2. Finalidades del uso</h2>
 <ul>
@@ -35,6 +37,8 @@
 <li>Verificar las compras y entregar los productos, aplicar reembolsos y cancelaciones, y responder a consultas</li>
 <li>Verificar la visualización de anuncios y entregar recompensas</li>
 <li>Prevenir el uso fraudulento (entregas duplicadas, registros de compras o anuncios falsificados) y operar el servicio de forma estable</li>
+<li>Detectar y corregir los errores que se producen en la aplicación (diagnóstico de errores)</li>
+<li>Pedir que actualicen a quienes usan versiones de la aplicación que ya no son compatibles (número de compilación de la aplicación)</li>
 <li>Restringir los anuncios y las funciones de compra según la edad</li>
 </ul>
 
@@ -42,7 +46,7 @@
 <table>
 <tr><th>Tratamiento</th><th>Base jurídica</th></tr>
 <tr><td>Cuenta, registros del juego, clasificación del desafío semanal, verificación y entrega de compras, entrega de recompensas por anuncios</td><td>Ejecución del contrato de uso con usted</td></tr>
-<tr><td>Registros de acceso, revisión de denuncias de apodos, prevención del uso fraudulento, prevención de entregas duplicadas</td><td>El interés legítimo del Operador en la seguridad del servicio, la prevención del fraude y la protección de los usuarios frente a apodos inapropiados</td></tr>
+<tr><td>Registros de acceso, diagnóstico de errores, avisos de actualización para versiones antiguas, revisión de denuncias de apodos, prevención del uso fraudulento, prevención de entregas duplicadas</td><td>El interés legítimo del Operador en la seguridad del servicio, la prevención del fraude, la corrección de errores y el funcionamiento estable del servicio, y la protección de los usuarios frente a apodos inapropiados</td></tr>
 <tr><td>Uso del identificador de publicidad para anuncios personalizados</td><td>Su consentimiento (ventana de consentimiento de anuncios, permiso de seguimiento en iOS). Puede retirarlo en cualquier momento</td></tr>
 <tr><td>Conservación de registros exigida por la ley</td><td>Obligación legal</td></tr>
 </table>
@@ -52,6 +56,7 @@
 <ul>
 <li>Para evitar que una misma compra se entregue dos veces o que se entregue una compra reembolsada, los números de transacción, los ID de producto, los nombres de tienda, el estado de entrega y la fecha y hora de reembolso que no están vinculados a ninguna cuenta se conservan después de la eliminación.</li>
 <li>Los registros de acceso del proveedor del servidor se conservan durante 7 días y luego se eliminan.</li>
+<li>Los diagnósticos de errores no contienen ningún identificador de cuenta, por lo que, al eliminar su cuenta, no podemos localizar y eliminar solo los registros de esa cuenta, y no se eliminan junto con ella. Estos registros no se eliminan a una hora programada: los que tienen más de 30 días se eliminan cuando se guarda un nuevo diagnóstico de errores. Por ello, pueden conservarse más de 30 días mientras no llegue ningún registro nuevo.</li>
 <li>La información que la ley exija conservar se guarda por separado durante el plazo correspondiente.</li>
 </ul>
 <p>La eliminación borra los datos de la base de datos de forma que no se puedan recuperar. Si elimina la aplicación, también se elimina la información guardada solo en su dispositivo.</p>
@@ -60,7 +65,7 @@
 <p>Para operar el Juego, el Operador encarga el tratamiento de información personal a las siguientes empresas. Estas empresas pueden tratar la información fuera del país en el que usted vive.</p>
 <table>
 <tr><th>Destinatario (contacto)</th><th>Tarea encargada</th><th>Información transferida</th><th>País</th></tr>
-<tr><td>Supabase, Inc. (<a href="https://supabase.com/privacy">supabase.com/privacy</a>)</td><td>Operación del servidor del juego, la base de datos y el inicio de sesión</td><td>Registros de cuenta, juego, desafío semanal, compras, recompensas por anuncios y acceso indicados en el apartado 1</td><td>Corea del Sur (Seúl)</td></tr>
+<tr><td>Supabase, Inc. (<a href="https://supabase.com/privacy">supabase.com/privacy</a>)</td><td>Operación del servidor del juego, la base de datos y el inicio de sesión</td><td>Registros de cuenta, juego, desafío semanal, compras, recompensas por anuncios y acceso, y diagnósticos de errores, indicados en el apartado 1</td><td>Corea del Sur (Seúl)</td></tr>
 <tr><td>Google LLC, AdMob (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)</td><td>Servicio de anuncios con recompensa, verificación de la visualización de anuncios</td><td>ID de cuenta del juego (para verificar recompensas), identificador de publicidad (si lo permite), información del dispositivo y de la conexión</td><td>Estados Unidos y otros países donde Google tiene centros de datos</td></tr>
 <tr><td>Apple Inc. (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>)</td><td>Inicio de sesión con Apple, pagos en App Store</td><td>Información necesaria para el inicio de sesión y el pago</td><td>Estados Unidos y otros</td></tr>
 <tr><td>Google LLC (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)</td><td>Inicio de sesión con Google, pagos en Google Play</td><td>Información necesaria para el inicio de sesión y el pago</td><td>Estados Unidos y otros</td></tr>
